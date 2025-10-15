@@ -1,0 +1,11 @@
+{
+	"name": "Frontend",
+	"description": "",
+	"version": "1.0.0",
+	"homepage": "",
+	"mainsrc": "./src",
+	"projects": [],
+	"dependencies": {
+		"github.com/academiadocodigo/router4delphi": "^1.1.3"
+	}
+}

@@ -1,0 +1,139 @@
+object PgReserva: TPgReserva
+  Left = 0
+  Top = 0
+  Caption = 'Form1'
+  ClientHeight = 570
+  ClientWidth = 380
+  FormFactor.Width = 320
+  FormFactor.Height = 480
+  FormFactor.Devices = [Desktop]
+  OnShow = FormShow
+  DesignerMasterStyle = 0
+  object lytReserva: TLayout
+    Align = Client
+    Size.Width = 380.000000000000000000
+    Size.Height = 570.000000000000000000
+    Size.PlatformDefault = False
+    TabOrder = 0
+    object rctReserva: TRectangle
+      Align = Contents
+      Fill.Color = xFF191919
+      Size.Width = 380.000000000000000000
+      Size.Height = 570.000000000000000000
+      Size.PlatformDefault = False
+      Stroke.Kind = None
+      object lytToolBar: TLayout
+        Align = Top
+        Margins.Left = 10.000000000000000000
+        Margins.Right = 10.000000000000000000
+        Position.X = 10.000000000000000000
+        Size.Width = 360.000000000000000000
+        Size.Height = 50.000000000000000000
+        Size.PlatformDefault = False
+        TabOrder = 0
+        object lytBack: TLayout
+          Align = Left
+          TabOrder = 0
+          object imgBack: TImage
+            MultiResBitmap.Height = 64
+            MultiResBitmap.Width = 64
+            MultiResBitmap = <
+              item
+                Width = 64
+                Height = 64
+                PNG = {
+                  89504E470D0A1A0A0000000D4948445200000040000000400806000000AA6971
+                  DE0000000473424954080808087C086488000001BF49444154789CEDDA3B6ED4
+                  501406E011058F1A29EC80A14890601550049642156A76024DE8485802128F65
+                  10245A324A3294848FC616A390447E5CFB20FB7CD574FE8FA5F97DEFD55D2C52
+                  4A29A594FE6358E23D7E625DFD7E109D6B14D8C5997FAD703F3ADFA0B087F34B
+                  86AF1D46671C046EE1F53583D74EA3B316872D7C6A303CFC88CE5B147670D470
+                  78D88FCE5CCC35657795E3C9946083B2BBE8083BD1B97BC3CD8665B7E90BEE45
+                  67EF0D77F1A1E5F06F71273A7B6FD8C6D71683FFC6ABE8DC45E0094E5A0CBFC6
+                  F3E8DC45E0057EB518FE3B1E47E7EE2DCB2ECBAEB12CBBE8DC4564D9B5936517
+                  9DBDB70EDBD873EC45E72EA23AB05CB518FE0CBBD1B98BC1418BE1A7B18DDD84
+                  D386C37FC45674DE8B6E8CFC3C233F6F787837F7BFC0B23A9F6B6A5A25B898FB
+                  67B0D66321743B3A7B311D97C29F27B114DE546D86DA1C734F6333B4094F67BB
+                  1DAE55E538CF03915A966396E35F1DCBF15174EEA2B21CBBAD1CB31C2B932BC7
+                  A67781364DB21C5F76B820B11D9DBB283C9BED15991A1EE25B8B97309D4B52B5
+                  595F93AB55E5F8A6C10B3889CE3AA806E578109D71705539AE2F197E856574BE
+                  515407AF87D58B38C6FEE4BE0029A594521ADD1FBE0C4660C0CE761C00000000
+                  49454E44AE426082}
+                FileName = 'C:\Projectos\BarberPlus\Frontend\assets\back.png'
+              end>
+            Align = Client
+          end
+        end
+        object lytTitulo: TLayout
+          Align = Contents
+          Size.Width = 360.000000000000000000
+          Size.Height = 50.000000000000000000
+          Size.PlatformDefault = False
+          TabOrder = 1
+          object lblTitulo: TLabel
+            Align = Contents
+            StyledSettings = [Family]
+            HitTest = True
+            Size.Width = 360.000000000000000000
+            Size.Height = 50.000000000000000000
+            Size.PlatformDefault = False
+            TextSettings.Font.Size = 16.000000000000000000
+            TextSettings.Font.StyleExt = {00070000000000000004000000}
+            TextSettings.FontColor = claWhite
+            TextSettings.HorzAlign = Center
+            Text = 'Reserva'
+            TabOrder = 0
+            OnClick = lblTituloClick
+          end
+        end
+      end
+      object lblServico: TLabel
+        Align = Top
+        StyledSettings = [Family]
+        Position.Y = 50.000000000000000000
+        Size.Width = 380.000000000000000000
+        Size.Height = 20.000000000000000000
+        Size.PlatformDefault = False
+        TextSettings.Font.Size = 14.000000000000000000
+        TextSettings.Font.StyleExt = {00060000000000000004000000}
+        TextSettings.FontColor = xFFFE9900
+        TextSettings.HorzAlign = Center
+        Text = 'servi'#231'o'
+        TabOrder = 1
+      end
+      object lblPro: TLabel
+        Align = Top
+        StyledSettings = [Family]
+        Position.Y = 70.000000000000000000
+        Size.Width = 380.000000000000000000
+        Size.Height = 30.000000000000000000
+        Size.PlatformDefault = False
+        TextSettings.Font.Size = 16.000000000000000000
+        TextSettings.Font.StyleExt = {00060000000000000004000000}
+        TextSettings.FontColor = claWhite
+        TextSettings.HorzAlign = Center
+        Text = 'Escolha um profissional'
+        TabOrder = 2
+      end
+      object lstPro: TListBox
+        Align = Client
+        Margins.Left = 10.000000000000000000
+        Margins.Top = 10.000000000000000000
+        Margins.Right = 10.000000000000000000
+        Size.Width = 360.000000000000000000
+        Size.Height = 460.000000000000000000
+        Size.PlatformDefault = False
+        StyleLookup = 'transparentlistboxstyle'
+        TabOrder = 3
+        ShowScrollBars = False
+        DisableFocusEffect = True
+        DefaultItemStyles.ItemStyle = ''
+        DefaultItemStyles.GroupHeaderStyle = ''
+        DefaultItemStyles.GroupFooterStyle = ''
+        OnItemClick = lstProItemClick
+        Viewport.Width = 360.000000000000000000
+        Viewport.Height = 460.000000000000000000
+      end
+    end
+  end
+end

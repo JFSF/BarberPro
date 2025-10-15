@@ -1,0 +1,66 @@
+object FrameServico: TFrameServico
+  Align = Center
+  HitTest = False
+  Size.Width = 150.000000000000000000
+  Size.Height = 150.000000000000000000
+  Size.PlatformDefault = False
+  object rctBackground: TRectangle
+    Align = Center
+    Fill.Color = xFF232323
+    HitTest = False
+    Size.Width = 130.000000000000000000
+    Size.Height = 130.000000000000000000
+    Size.PlatformDefault = False
+    Stroke.Kind = None
+    XRadius = 8.000000000000000000
+    YRadius = 8.000000000000000000
+    object lytServico: TLayout
+      Align = Center
+      Size.Width = 110.000000000000000000
+      Size.Height = 110.000000000000000000
+      Size.PlatformDefault = False
+      TabOrder = 0
+      object lytDescricao: TLayout
+        Align = Bottom
+        Position.Y = 90.000000000000000000
+        Size.Width = 110.000000000000000000
+        Size.Height = 20.000000000000000000
+        Size.PlatformDefault = False
+        TabOrder = 0
+        object lblDescricao: TLabel
+          Align = Client
+          StyledSettings = [Family]
+          Size.Width = 110.000000000000000000
+          Size.Height = 20.000000000000000000
+          Size.PlatformDefault = False
+          TextSettings.Font.Size = 14.000000000000000000
+          TextSettings.Font.StyleExt = {00060000000000000004000000}
+          TextSettings.FontColor = claWhite
+          TextSettings.HorzAlign = Center
+          Text = '. . .'
+          TabOrder = 0
+        end
+      end
+      object lytImagem: TLayout
+        Align = Client
+        Size.Width = 110.000000000000000000
+        Size.Height = 90.000000000000000000
+        Size.PlatformDefault = False
+        TabOrder = 1
+        object imgServico: TImage
+          MultiResBitmap.Height = 100
+          MultiResBitmap.Width = 100
+          MultiResBitmap = <
+            item
+            end>
+          Align = Client
+          HitTest = False
+          Size.Width = 110.000000000000000000
+          Size.Height = 90.000000000000000000
+          Size.PlatformDefault = False
+          WrapMode = Stretch
+        end
+      end
+    end
+  end
+end

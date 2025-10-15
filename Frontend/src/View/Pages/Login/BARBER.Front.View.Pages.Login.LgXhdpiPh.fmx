@@ -1,0 +1,43 @@
+inherited PgLogin_LgXhdpiPh: TPgLogin_LgXhdpiPh
+  ClientHeight = 695
+  ClientWidth = 450
+  DesignerMasterStyle = 0
+  inherited lytMainLogin: TLayout
+    Size.Width = 450.000000000000000000
+    Size.Height = 695.000000000000000000
+    inherited imgLogo: TImage
+      MultiResBitmap.Height = 404
+      MultiResBitmap.Width = 279
+      Size.Width = 450.000000000000000000
+    end
+    inherited lblRegistar: TLabel
+      Position.Y = 665.000000000000000000
+      Size.Width = 450.000000000000000000
+      TextSettings.Font.StyleExt = {00060000000000000004000000}
+    end
+    inherited lytFormLogin: TLayout
+      inherited lblEmail: TLabel
+        TextSettings.Font.StyleExt = {00060000000000000004000000}
+      end
+      inherited edtEmail: TEdit
+        TextSettings.Font.StyleExt = {00060000000000000004000000}
+        Size.Height = 32.000000000000000000
+      end
+      inherited lblPassword: TLabel
+        Position.Y = 82.000000000000000000
+        TextSettings.Font.StyleExt = {00060000000000000004000000}
+      end
+      inherited edtPassword: TEdit
+        TextSettings.Font.StyleExt = {00060000000000000004000000}
+        Position.Y = 112.000000000000000000
+        Size.Height = 32.000000000000000000
+      end
+      inherited rctBotao: TRectangle
+        Position.Y = 169.000000000000000000
+        inherited btnLogin: TSpeedButton
+          TextSettings.Font.StyleExt = {00060000000000000004000000}
+        end
+      end
+    end
+  end
+end
